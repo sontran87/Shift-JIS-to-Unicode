@@ -1,0 +1,14 @@
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\bin\Debug\Shift-JIS to Unicode.exe.config
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\bin\Debug\Shift-JIS to Unicode.exe
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\bin\Debug\Shift-JIS to Unicode.pdb
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\bin\Debug\Shift-JIS to Unicode.xml
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\MainWindow.baml
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\MainWindow.g.vb
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Application.g.vb
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift-JIS to Unicode_MarkupCompile.cache
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift-JIS to Unicode.g.resources
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift_JIS_to_Unicode.Resources.resources
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift-JIS to Unicode.vbproj.GenerateResource.Cache
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift-JIS to Unicode.exe
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift-JIS to Unicode.xml
+e:\userdata\documents\visual studio 2017\Projects\Shift-JIS to Unicode\Shift-JIS to Unicode\obj\Debug\Shift-JIS to Unicode.pdb

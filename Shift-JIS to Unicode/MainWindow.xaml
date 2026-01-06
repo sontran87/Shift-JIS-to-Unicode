@@ -1,0 +1,36 @@
+﻿<Window x:Class="MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CSV Shift-JIS ➣➣➣ Unicode Converter by Sontr" Height="304.938" Width="848.135">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="📥 File Nguồn (Shift-JIS):" FontWeight="Bold" Margin="0,0,0,5" FontSize="13"/>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,15">
+            <TextBox x:Name="TxtInput" IsReadOnly="True" Width="550" Height="34" VerticalContentAlignment="Center"/>
+            <Button x:Name="BtnSelectInput" Content="📁 Chọn..." Width="100" Height="34" Margin="10,0,10,0" Click="BtnSelectInput_Click" RenderTransformOrigin="6.674,0.523"/>
+            <Button x:Name="BtnOpenInputFolder" Content="🗂️ Mở thư mục" Width="120" Height="34"
+                    IsEnabled="False" Click="BtnOpenInputFolder_Click" Margin="0,0,0,0"/>
+        </StackPanel>
+
+        <TextBlock Grid.Row="2" Text="📤 Thư mục lưu kết quả Unicode (UTF-8):" FontWeight="Bold" Margin="0,0,0,5" FontSize="13"/>
+        <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="0,0,0,15">
+            <TextBox x:Name="TxtOutput" IsReadOnly="True" Width="550" Height="34" VerticalContentAlignment="Center"/>
+            <Button x:Name="BtnSelectOutput" Content="📁 Lưu vào..." Width="100" Height="34" Margin="10,0,10,0" Click="BtnSelectOutput_Click"/>
+            <Button x:Name="BtnOpenOutputFolder" Content="🗂️ Mở thư mục" Width="120" Height="34" 
+                    IsEnabled="False" Click="BtnOpenOutputFolder_Click" Margin="0,0,0,0" RenderTransformOrigin="0.758,0.439"/>
+        </StackPanel>
+
+        <Button x:Name="BtnConvert" Grid.Row="4" Content="🚀 CHUYỂN ĐỔI CSV SHIFT-JIS ➣➣➣ UNICODE" 
+                Height="55" FontSize="18" FontWeight="Bold" 
+                Background="#2196F3" Foreground="White" 
+                Click="BtnConvert_Click" Margin="0,25,0,0"/>
+    </Grid>
+</Window>
